@@ -39,6 +39,16 @@ body {
   z-index: 1;
   height: 88vh;
 }
+/* bandeau-andres*/
+.bandeau-bg-recrutement {
+  background-image: url("../img/recrutement.png");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 88vh;
+}
+
 /* bandeau-bg-activites */
 .bandeau-bg-activites {
   background-image: url("../img/mongolfiere-2.jpg");
