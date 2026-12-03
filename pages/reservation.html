@@ -81,12 +81,14 @@
         </div>
       </div>
     </nav>
-
     
     <main class="container-fluid" style="max-width: 1000px">
         <!-- section : Présentation Activités-->
+
+      <!--ANDRES : ajout de formulaire-->
       <section>
-          <div class="row text-center py-5">
+        
+        <div class="row text-center py-5">
             <div class="col-md-12">
               <h1 class="my-5">Réservation des Chambres</h1>
               <p class="lead">
@@ -94,7 +96,214 @@
               </p>
             </div>
           </div>
+
+        <div class="col-md-12 my-5">
+          <div class="row justify-content-center">
+            <div class="col-lg-9">
+              <form
+                method="post"
+                action="contact.php"
+                style="max-width: 600px"
+                class="mx-auto"
+              >
+                <div class="row g-3">
+                  <div class="col-md-12">
+                    <label for="your-name" class="form-label">Type de chambre</label>
+                    
+                    <select class="form-control">
+                      <option>Choisissez une option</option>
+                    </select>
+
+                  </div>
+                  <div class="col-md-12">
+
+                    <label for="your-surname" class="form-label">Date d'arrivée</label>
+                    
+                    <input
+                      type="date"
+                      class="form-control"
+                      id="your-surname"
+                      name="your-surname"
+                      required
+                    />
+
+                  </div>
+    
+
+                  <div class="col-md-12">
+                    <label for="your-surname" class="form-label">Date d'arrivée</label>
+                    
+                    <input
+                      type="date"
+                      class="form-control"
+                      id="your-surname"
+                      name="your-surname"
+                      required
+                    />
+                  </div>
+                  <div class="col-12">
+                    <div class="row justify-content-md-end">
+                      <div class="col-md-12">
+                        <button
+                          data-res="<?php echo $sum; ?>"
+                          type="submit"
+                          class="btn btn-dark w-100 fw-bold"
+                        >
+                          Réserver
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
       </section>
+
+      <section>
+        
+        <div class="row text-center py-5">
+            <div class="col-md-12">
+              <h1 class="my-5">Réservation des Soins</h1>
+              <p class="lead">
+                Réservez votre soin au Spa de l'Hôtel Chambord pour une expérience relaxante.   
+              </p>
+            </div>
+          </div>
+
+        <div class="col-md-12 my-5">
+          <div class="row justify-content-center">
+            <div class="col-lg-9">
+              <form
+                method="post"
+                action="contact.php"
+                style="max-width: 600px"
+                class="mx-auto"
+              >
+                <div class="row g-3">
+                  <div class="col-md-12">
+                    <label for="your-name" class="form-label">Type de soin</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="your-name"
+                      name="your-name"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-12">
+                    <label for="your-surname" class="form-label">Date d'arrivée</label>
+                    <input
+                      type="date"
+                      class="form-control"
+                      id="your-surname"
+                      name="your-surname"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-12">
+                    <label for="your-email" class="form-label">Date de départ</label>
+                    <input
+                      type="date"
+                      class="form-control"
+                      id="your-email"
+                      name="your-email"
+                      required
+                    />
+                  </div>
+                  <div class="col-12">
+                    <div class="row justify-content-md-end">
+                      <div class="col-md-12">
+                        <button
+                          data-res="<?php echo $sum; ?>"
+                          type="submit"
+                          class="btn btn-dark w-100 fw-bold"
+                        >
+                          Réserver
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        
+        <div class="row text-center py-5">
+            <div class="col-md-12">
+              <h1 class="my-5">Réservation d'une table</h1>
+              <p class="lead">
+                Réservez votre table au Restaurant de l'Hôtel Chambord.
+              </p>
+            </div>
+          </div>
+
+        <div class="col-md-12 my-5">
+          <div class="row justify-content-center">
+            <div class="col-lg-9">
+              <form
+                method="post"
+                action="contact.php"
+                style="max-width: 600px"
+                class="mx-auto"
+              >
+                <div class="row g-3">
+                  <div class="col-md-12">
+                    <label for="your-name" class="form-label">Type de table</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="your-name"
+                      name="your-name"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-12">
+                    <label for="your-surname" class="form-label">Date d'arrivée</label>
+                    <input
+                      type="date"
+                      class="form-control"
+                      id="your-surname"
+                      name="your-surname"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-12">
+                    <label for="your-email" class="form-label">Heure</label>
+                    <input
+                      type="time"
+                      class="form-control"
+                      id="your-email"
+                      name="your-email"
+                      required
+                    />
+                  </div>
+                  <div class="col-12">
+                    <div class="row justify-content-md-end">
+                      <div class="col-md-12">
+                        <button
+                          data-res="<?php echo $sum; ?>"
+                          type="submit"
+                          class="btn btn-dark w-100 fw-bold"
+                        >
+                          Réserver
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- formulaire d'avis -->
       
     </main>
     <!-- section : footer -->
